@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6;
+}
+
+.titulo {
+    color: red;
+    text-align: center;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: #27d3d3;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.formulario h2 {
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.radios label,
+.checks label {
+    display: block;
+    font-weight: normal;
+}
+
+.btn-enviar {
+    width: 100%;
+    background-color: #1cc88a;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-borrar {
+    width: 100%;
+    background-color: #e74a3b;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* CARRITO */
+.carrito {
+    background-color: yellow;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+.btn-completar {
+    width: 100%;
+    background-color: #32e875;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.producto {
+    background-color: #f2f2f2;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.btn-eliminar {
+    width: 100%;
+    background-color: #e91e63;
+    border: none;
+    padding: 8px;
+    color: white;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}

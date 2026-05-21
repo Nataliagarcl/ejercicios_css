@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 150</title>
+    <link rel="stylesheet" href="css_scss/css-ejercicio150.css">
+</head>
+<body>
+
+<h2 class="titulo">
+    150. Ejercicio. (Unidades y Colores) (Tablas) (Formularios) 
+    (Maquetación y Colocación)
+</h2>
+
+<div class="contenedor">
+
+    <!-- COLUMNA IZQUIERDA -->
+    <div class="formulario">
+        <h2>Heladería</h2>
+
+        <form>
+            <label>Añade un producto:</label>
+
+            <label>Categoría:</label>
+            <select>
+                <option>Selecciona Categoría...</option>
+                <option>Helado</option>
+                <option>Batido</option>
+            </select>
+
+            <label>Sabores que ofrecemos</label>
+            <input type="text" placeholder="Sabor">
+
+            <label>Cantidad:</label>
+            <input type="number">
+
+            <div class="radios">
+                <label><input type="radio" name="tam"> Pequeño (2)</label>
+                <label><input type="radio" name="tam"> Mediano (5)</label>
+                <label><input type="radio" name="tam"> Grande (7)</label>
+            </div>
+
+            <label>Complementos:</label>
+            <div class="checks">
+                <label><input type="checkbox"> Maní</label>
+                <label><input type="checkbox"> Chispas de Chocolate</label>
+                <label><input type="checkbox"> Chispas de Colores</label>
+                <label><input type="checkbox"> Leche Condensada</label>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+            <button type="reset" class="btn-borrar">Borrar</button>
+        </form>
+    </div>
+
+    <!-- COLUMNA DERECHA -->
+    <div class="carrito">
+        <button class="btn-completar">Completar Compra</button>
+
+        <div class="producto">
+            <h4>Torta de Chocolate</h4>
+            <p>
+                Cantidad: 3 Precio: 14  
+                Complementos: Maní, Chispas de chocolate,
+                Chispas de Colores, Leche Condensada  
+                4 c/u | Total a pagar: 60
+            </p>
+            <button class="btn-eliminar">Eliminar</button>
+        </div>
+
+        <div class="producto">
+            <h4>Helado de Fresa</h4>
+            <p>
+                Cantidad: 1 Precio: 9.98  
+                Complementos: Maní, 4 c/u  
+                Total a pagar: 20.98
+            </p>
+            <button class="btn-eliminar">Eliminar</button>
+        </div>
+
+        <div class="producto">
+            <h4>Helado de Limón</h4>
+            <p>
+                Cantidad: 12 Precio: 6  
+                Complementos: Maní, 4 c/u  
+                Total a pagar: 81
+            </p>
+            <button class="btn-eliminar">Eliminar</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
